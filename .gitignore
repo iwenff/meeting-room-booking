@@ -1,0 +1,16 @@
+node_modules/
+dist/
+playwright-report/
+test-results/
+coverage/
+.cache/
+.vite/
+.vercel/
+.idea/
+.vscode/
+.DS_Store
+*.log
+*.local
+.env
+.env.*
+artifacts/
